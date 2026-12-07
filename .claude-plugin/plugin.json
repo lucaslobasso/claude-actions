@@ -1,0 +1,33 @@
+{
+  "name": "actions",
+  "version": "0.1.0",
+  "description": "Quick-action buttons floating at the bottom right of Claude Code: voice and hand off to a fresh session",
+  "author": {
+    "name": "Lucas Lobasso",
+    "url": "https://github.com/lucaslobasso"
+  },
+  "homepage": "https://github.com/lucaslobasso/claude-actions",
+  "repository": "https://github.com/lucaslobasso/claude-actions",
+  "license": "MIT",
+  "keywords": ["ui", "buttons", "voice", "handoff", "terminal"],
+  "userConfig": {
+    "showVoice": {
+      "type": "boolean",
+      "title": "Voice button",
+      "description": "Show the button that turns on voice mode (tap Space to talk)",
+      "default": true
+    },
+    "showHandoff": {
+      "type": "boolean",
+      "title": "Handoff button",
+      "description": "Show the button that hands the work off to a fresh session",
+      "default": true
+    },
+    "handoffCommand": {
+      "type": "string",
+      "title": "Handoff command",
+      "description": "Slash command the Handoff button runs, without the slash. Empty: the first installed command with \"handoff\" in its name, else a handoff prompt",
+      "default": ""
+    }
+  }
+}
