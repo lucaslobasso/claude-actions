@@ -1,6 +1,6 @@
 {
   "name": "actions",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Quick-action buttons floating at the bottom right of Claude Code: voice and hand off to a fresh session",
   "author": {
     "name": "Lucas Lobasso",

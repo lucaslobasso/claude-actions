@@ -4,6 +4,10 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757.svg)](#install)
 
+<p align="center">
+  <img src="docs/screenshot.png" alt="Screenshot: a small row with 'voice' and 'handoff' buttons floating at the right, just above the prompt box, with 'handoff' highlighted under the mouse" width="760">
+</p>
+
 A Claude Code plugin that puts a few quick-action buttons at the bottom right of the terminal, just above the prompt. Click one instead of remembering a command.
 
 > Unofficial community project, not affiliated with Anthropic.
@@ -35,7 +39,7 @@ claude plugin install actions@claude-actions --scope user
 | Button | What it does |
 | --- | --- |
 | `● voice` | Runs `/voice tap`: voice mode comes on, then tap **Space** to start talking and tap again to send. Plugins can't start a recording themselves, so this is one click plus Space. Voice mode needs a claude.ai login and an audio recorder (SoX on Linux); if one is missing, `/voice` says so in the transcript. |
-| `⇢ handoff` | Hands the work off to a fresh session. It runs a handoff command if you have one (the `handoffCommand` setting, or else the first installed command with "handoff" in its name, such as [claude-sessions](https://github.com/lucaslobasso/claude-sessions)' context-handoff). With none, it asks Claude to write `HANDOFF.md`: the goal, what is done, what is left, decisions and open questions, so a new session can pick up from it. |
+| `→ handoff` | Hands the work off to a fresh session. It runs a handoff command if you have one (the `handoffCommand` setting, or else the first installed command with "handoff" in its name, such as [claude-sessions](https://github.com/lucaslobasso/claude-sessions)' context-handoff). With none, it asks Claude to write `HANDOFF.md`: the goal, what is done, what is left, decisions and open questions, so a new session can pick up from it. |
 
 The row hides while Claude asks you something, and when the window is too narrow.
 

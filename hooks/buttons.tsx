@@ -10,7 +10,7 @@ type State = { hover?: Action; pressed?: Action }
 
 export const BUTTONS: readonly { action: Action; label: string }[] = [
   { action: 'voice', label: ' ● voice ' },
-  { action: 'handoff', label: ' ⇢ handoff ' },
+  { action: 'handoff', label: ' → handoff ' },
 ]
 const GAP = 1
 

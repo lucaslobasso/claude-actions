@@ -3,14 +3,14 @@
   "owner": { "name": "Lucas Lobasso", "url": "https://github.com/lucaslobasso" },
   "metadata": {
     "description": "Quick-action buttons for Claude Code",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "plugins": [
     {
       "name": "actions",
       "source": "./",
       "description": "Floating buttons at the bottom right: voice mode and hand off to a fresh session",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "ui",
       "keywords": ["ui", "buttons", "voice", "handoff"]
     }
