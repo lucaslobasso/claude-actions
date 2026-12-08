@@ -4,10 +4,6 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757.svg)](#install)
 
-<p align="center">
-  <img src="docs/screenshot.png" alt="Screenshot: a small row with 'voice' and 'handoff' buttons floating at the right, just above the prompt box, with 'handoff' highlighted under the mouse" width="760">
-</p>
-
 A Claude Code plugin that puts a few quick-action buttons at the bottom right of the terminal, just above the prompt. Click one instead of remembering a command.
 
 > Unofficial community project, not affiliated with Anthropic.
