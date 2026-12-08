@@ -38,7 +38,7 @@ claude plugin install actions@claude-actions --scope user
 
 | Button | What it does |
 | --- | --- |
-| `● voice` | Runs `/voice tap`: voice mode comes on, then tap **Space** to start talking and tap again to send. Plugins can't start a recording themselves, so this is one click plus Space. Voice mode needs a claude.ai login and an audio recorder (SoX on Linux); if one is missing, `/voice` says so in the transcript. |
+| `○ voice` / `● voice` | Turns voice mode on and off, so the dot tells you how to talk to Claude: **`○` off**, type as usual; **`●` on**, tap **Space** (with the prompt empty) to start talking and tap again to send. Plugins can't start a recording themselves, so it's one click plus Space. Each session starts with voice mode off (a `/voice off` row at the top), and the dot follows any `/voice` you type too. Voice mode needs a claude.ai login and an audio recorder (SoX on Linux); if one is missing, `/voice` says so in the transcript. |
 | `→ handoff` | Hands the work off to a fresh session. It runs a handoff command if you have one (the `handoffCommand` setting, or else the first installed command with "handoff" in its name, such as [claude-sessions](https://github.com/lucaslobasso/claude-sessions)' context-handoff). With none, it asks Claude to write `HANDOFF.md`: the goal, what is done, what is left, decisions and open questions, so a new session can pick up from it. |
 
 The row hides while Claude asks you something, and when the window is too narrow.
@@ -55,7 +55,7 @@ In `/config` under **actions**:
 
 ## How it works
 
-The plugin draws a zero-width cell beside the prompt (`ui.render` for `BesidePrompt`) with a row floating from it, anchored above the prompt box. The row is a small surface module (`hooks/buttons.tsx`) that highlights the button under the mouse and posts the clicked action to the hooks module, which runs `/voice`, the handoff command or the handoff prompt. It writes no files of its own and never touches `settings.json`.
+The plugin draws a zero-width cell beside the prompt (`ui.render` for `BesidePrompt`) with a row floating from it, anchored above the prompt box. The row is a small surface module (`hooks/buttons.tsx`) that highlights the button under the mouse and posts the clicked action to the hooks module, which runs `/voice`, the handoff command or the handoff prompt. Whether voice mode is on is read from what each `/voice` run replies, since no API reports it. The plugin writes no files of its own; `/voice` saves voice mode in your settings, as it does when you type it.
 
 ## Troubleshooting
 

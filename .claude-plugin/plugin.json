@@ -1,6 +1,6 @@
 {
   "name": "actions",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Quick-action buttons floating at the bottom right of Claude Code: voice and hand off to a fresh session",
   "author": {
     "name": "Lucas Lobasso",
@@ -10,11 +10,12 @@
   "repository": "https://github.com/lucaslobasso/claude-actions",
   "license": "MIT",
   "keywords": ["ui", "buttons", "voice", "handoff", "terminal"],
+  "types": "./types/index.d.ts",
   "userConfig": {
     "showVoice": {
       "type": "boolean",
       "title": "Voice button",
-      "description": "Show the button that turns on voice mode (tap Space to talk)",
+      "description": "Show the button that turns voice mode on and off (● on: tap Space to talk; ○ off: type)",
       "default": true
     },
     "showHandoff": {
