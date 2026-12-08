@@ -18,7 +18,7 @@ test('with no handoff command it asks Claude for a HANDOFF.md', () => {
 })
 
 test('a click lands on the button under it, not on the gap', () => {
-  // " ● voice " is 9 columns, then 1 blank, then " ⇢ handoff ".
+  // " ● voice " is 9 columns, then 1 blank, then " → handoff ".
   expect(buttonAt(BUTTONS, 0)).toBe(0)
   expect(buttonAt(BUTTONS, 8)).toBe(0)
   expect(buttonAt(BUTTONS, 9)).toBe(-1)
